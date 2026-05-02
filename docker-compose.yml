@@ -1,0 +1,10 @@
+﻿services:
+  hermes-api-go:
+    build: .
+    image: ghcr.io/alanweb7/hermes-api-go:latest
+    container_name: hermes-api-go
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
